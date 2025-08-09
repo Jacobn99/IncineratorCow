@@ -1,0 +1,4 @@
+name: IncineratorCow2Final
+version: '1.0-SNAPSHOT'
+main: org.jacobn99.incineratorCow2Final.IncineratorCow2Final
+api-version: '1.21'
